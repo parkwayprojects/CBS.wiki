@@ -13,7 +13,7 @@ https://URL/api/v1/invoice/create
 
 Property      | Description                                            | Data Format   | Mandatory   |
 ------------- | -------------------------------------------------------| ------------- | ------------|   
-Signature     | HMACSHA256 hash of the concatenation of RevenueHeadID <br/> Amount (2 decimal places), CallBackURL, ClientID | `string` | Y |
+Signature     | HMACSHA256 hash of the concatenation of RevenueHeadID, <br/> Amount (2 decimal places), CallBackURL, ClientID | `string` | Y |
 Client ID     | Identifier of the integrating system on CBS (To be provided) | `string` | Y |
 
 _Note:_  The signature concatenation is hashed with the client secret 
@@ -92,7 +92,7 @@ Property      | Description                                            | Data Fo
 ------------- | -------------------------------------------------------| ------------- | ------------|   
 InvoiceNumber     | Unique invoice number generated from CBS | `string` | Y |
 InvoicePreviewUrl         | URL to preview the generated invoice   | `string` | Y |
-AmountDue         | URL to preview the generated invoice  | `decimal` | Y |
+AmountDue         | Amount due on the invoice  | `decimal` | Y |
 CustomerId         | Customer Id for ref   | `long` | N |
 Recipient         | Name of the Taxpayer   | `string` | Y |
 PayerId         | Tax payer reference value on CBS. It is unique per tax payer   | `string` | Y |
@@ -102,6 +102,7 @@ TIN         | Tax payer Identification Number    | `string` | N |
 MDAName         | MDA Name   | `string` | Y |
 RevenueHeadName         |Revenue Head Name   | `string` | Y |
 ExternalRefNumber         | External Reference Number   | `string` | Y |
+PaymentURL         | URL configured for online payments   | `string` | N |
 Description         | Invoice Description   | `string` | N |
 RequestReference         | Reference Passed during request | `string` | Y |
 IsDuplicateRequestReference  | If the request is a duplicate request (i.e. if multiple requests where sent with the same request reference),this value would be true                                         for subsequent request after the first one | `bool` | N |
@@ -122,7 +123,7 @@ IsDuplicateRequestReference  | If the request is a duplicate request (i.e. if mu
  "MDAName": "MDA TEST 2018 636788501722459205",
  "RevenueHeadName": "API SELF",
  "ExternalRefNumber": null,
- "PaymentURL": null,
+ "PaymentURL": "URL/c/make-payment/1000372608",
  "Description": "API SELF | CODE TEST 2018 636788501722464167/SELF",
  "InvoiceNumber": "1000372608",
  "InvoicePreviewUrl": "http://127.0.0.1/CashFlow.API/v2/ViewInvoice/1000372608/Html",
