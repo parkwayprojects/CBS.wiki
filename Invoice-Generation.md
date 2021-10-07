@@ -53,24 +53,24 @@ PayerId         | Payer Id   | `string` | Y |
 ### Sample Input parameter JSON payload ### 
 ```json
 {
- "RevenueHeadId": 16,
- "TaxEntityInvoice": {
- "TaxEntity": {
- "Recipient": "Tax Payer",
- "Email": "taxpayer@example.com",
- "Address": "API local",
- "PhoneNumber": "0804832361",
- "TaxPayerIdentificationNumber": "7777711",
- "RCNumber": null,
- "PayerId": null
- },
- "Amount": 8903,
- "InvoiceDescription": "Invoice Description here",
- "CategoryId": 1
- },
- "ExternalRefNumber": null,
- "RequestReference": "Unique ref per request, must be deterministic",
- "CallBackURL": "add a call back URL if payment notification is required"
+    "RevenueHeadId": 16,
+    "TaxEntityInvoice": {
+        "TaxEntity": {
+            "Recipient": "Tax Payer",
+            "Email": "taxpayer@example.com",
+            "Address": "API local",
+            "PhoneNumber": "0804832361",
+            "TaxPayerIdentificationNumber": "7777711",
+            "RCNumber": null,
+            "PayerId": null
+        },
+        "Amount": 8903,
+        "InvoiceDescription": "Invoice Description here",
+        "CategoryId": 1
+    },
+    "ExternalRefNumber": null,
+    "RequestReference": "Unique ref per request, must be deterministic",
+    "CallBackURL": "add a call back URL if payment notification is required"
 }
 ```
 ### Output Parameters [content-type - JSON] ###
@@ -144,14 +144,14 @@ ErrorMessage  | Error Message   | `string`      | Y           |
 
 ```json
 {
- "Error": true,
- "ErrorCode": "PPVE",
- "ResponseObject": [
- {
- "FieldName": "Address",
- "ErrorMessage": "Address field is required"
- }
- ]
+    "Error": true,
+    "ErrorCode": "PPVE",
+    "ResponseObject": [
+        {
+            "FieldName": "Address",
+            "ErrorMessage": "Address field is required"
+        }
+    ]
 }
 ```
 
