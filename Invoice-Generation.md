@@ -156,5 +156,5 @@ ErrorMessage  | Error Message   | `string`      | Y           |
 ```
 
 * Code Snippets
-    * [C#](https://github.com/parkwayprojects/CBS-CSharp-Snippets "Csharp code snippets")
+    * [C#](https://github.com/parkwayprojects/CBS-CSharp-Snippets/wiki/Invoice-Generation "Csharp code snippets")
     * [PHP](https://github.com/parkwayprojects/CBS-CSharp-Snippets "Php code snippets")
