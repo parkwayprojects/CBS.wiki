@@ -110,25 +110,25 @@ IsDuplicateRequestReference  | If the request is a duplicate request (i.e. if mu
 ### Sample Output parameter JSON payload (False) ### 
 ```json
 {
- "Error": false,
- "ErrorCode": null,
- "ResponseObject": {
- "CustomerPrimaryContactId": 352613,
- "CustomerId": 332619,
- "Recipient": "Tax Payer",
- "PayerId": "HA-000034",
- "Email": "taxpayer@example.com",
- "PhoneNumber": "0804832361",
- "TIN": "7777711",
- "MDAName": "MDA TEST 2018 636788501722459205",
- "RevenueHeadName": "API SELF",
- "ExternalRefNumber": null,
- "PaymentURL": "URL/c/make-payment/1000372608",
- "Description": "API SELF | CODE TEST 2018 636788501722464167/SELF",
- "InvoiceNumber": "1000372608",
- "InvoicePreviewUrl": "http://127.0.0.1/CashFlow.API/v2/ViewInvoice/1000372608/Html",
- "AmountDue": 8903
- }
+    "Error": false,
+    "ErrorCode": null,
+    "ResponseObject": {
+        "CustomerPrimaryContactId": 352613,
+        "CustomerId": 332619,
+        "Recipient": "Tax Payer",
+        "PayerId": "HA-000034",
+        "Email": "taxpayer@example.com",
+        "PhoneNumber": "0804832361",
+        "TIN": "7777711",
+        "MDAName": "MDA TEST 2018 636788501722459205",
+        "RevenueHeadName": "API SELF",
+        "ExternalRefNumber": null,
+        "PaymentURL": "URL/c/make-payment/1000372608",
+        "Description": "API SELF | CODE TEST 2018 636788501722464167/SELF",
+        "InvoiceNumber": "1000372608",
+        "InvoicePreviewUrl": "http://127.0.0.1/CashFlow.API/v2/ViewInvoice/1000372608/Html",
+        "AmountDue": 8903
+    }
 }
 ```
 
